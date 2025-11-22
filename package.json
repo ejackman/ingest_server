@@ -1,0 +1,24 @@
+{
+  "name": "y",
+  "version": "0.0.1",
+  "description": "This server sits in the background and is intended to take all of your media from removable sources and compy and sort it for you when you are done shooting. It takes files from the drives you specify and imports them to your maedia library.",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "node dist/app.js",
+    "compile": "tsc",
+    "compile-and-start": "npm run compile && npm run start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rick Jackman",
+  "license": "ISC",
+  "devDependencies": {
+    "@tsconfig/node-lts": "^24.0.0",
+    "@types/node": "^24.10.1",
+    "@types/sqlite3": "^3.1.11",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "drivelist": "^12.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
